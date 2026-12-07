@@ -1222,7 +1222,8 @@ footer .footer-phone a:focus-visible {
 }
 
 /* The single curly-cut service spans the full service grid. */
-#curly .service-item {
+#curly .service-item,
+.service-item-full {
   grid-column: 1 / -1;
 }
 
