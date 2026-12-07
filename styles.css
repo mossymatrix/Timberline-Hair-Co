@@ -1352,3 +1352,19 @@ summary:focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 4px;
 }
+
+/* Salon introduction */
+.salon-bio {
+  max-width: 850px;
+  margin-inline: auto;
+}
+.salon-bio h2 {
+  margin-bottom: 1.5rem;
+}
+.salon-bio p {
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+.salon-bio p:last-child {
+  margin-bottom: 0;
+}
