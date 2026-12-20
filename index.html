@@ -276,13 +276,29 @@
           <p>Amazing service and great vibes. Everyone was so knowledgeable and helpful.</p>
         </blockquote>
         <span class="client-review-source">K W · Google review</span>
+        <button class="client-review-link client-review-open" type="button" aria-haspopup="dialog" aria-controls="review-kw" aria-label="Read full review by K W">Read full review</button>
+        <dialog class="client-review-dialog" id="review-kw" aria-labelledby="review-kw-heading">
+          <h3 id="review-kw-heading">Review by K W</h3>
+          <blockquote><p>Amazing service and great vibes. Everyone was so knowledgeable and helpful. Love how versatile they are with handling quick trims usually on a walk in, or can do something extra when you have a strong need to change things up like me lol! Thanks team for all your dedication to making my hair goals a reality 😻</p></blockquote>
+          <form method="dialog">
+            <button class="btn btn-dark" type="submit" autofocus>Close</button>
+          </form>
+        </dialog>
       </li>
       <li class="client-review-card">
         <span class="client-review-mark" aria-hidden="true">“</span>
         <blockquote>
-          <p>Percy is awesome. She's been cutting my hair for years at this point and not only does it always come out great, she's just an all around cool person that's fun to chat with.</p>
+          <p>Percy is awesome. She's been cutting my hair for years at this point…</p>
         </blockquote>
         <span class="client-review-source">Alex M. · Google review</span>
+        <button class="client-review-link client-review-open" type="button" aria-haspopup="dialog" aria-controls="review-alex" aria-label="Read full review by Alex M.">Read full review</button>
+        <dialog class="client-review-dialog" id="review-alex" aria-labelledby="review-alex-heading">
+          <h3 id="review-alex-heading">Review by Alex M.</h3>
+          <blockquote><p>Percy is awesome. She's been cutting my hair for years at this point and not only does it always come out great, she's just an all around cool person that's fun to chat with. Highly recommend</p></blockquote>
+          <form method="dialog">
+            <button class="btn btn-dark" type="submit" autofocus>Close</button>
+          </form>
+        </dialog>
       </li>
       <li class="client-review-card">
         <span class="client-review-mark" aria-hidden="true">“</span>
@@ -290,10 +306,18 @@
           <p>Bre listened to what I wanted and made great suggestions to shape my beard into something great.</p>
         </blockquote>
         <span class="client-review-source">Dan G. · Google review</span>
+        <button class="client-review-link client-review-open" type="button" aria-haspopup="dialog" aria-controls="review-dan" aria-label="Read full review by Dan G.">Read full review</button>
+        <dialog class="client-review-dialog" id="review-dan" aria-labelledby="review-dan-heading">
+          <h3 id="review-dan-heading">Review by Dan G.</h3>
+          <blockquote><p>This is my new favorite place in the world. Bre and Tracy are great! My haircut and beard trim with the razor lineup included hot towels and great conversation. Bre listened to what I wanted and made great suggestions to shape my beard into something great. I made my next appointment before I left, I was so happy with the results. Great conversation, great cuts, local small business, and women-owned. What more could you want?</p></blockquote>
+          <form method="dialog">
+            <button class="btn btn-dark" type="submit" autofocus>Close</button>
+          </form>
+        </dialog>
       </li>
     </ul>
     <div class="client-review-actions">
-      <a class="client-review-link" href="https://www.google.com/maps/search/?api=1&amp;query=Timberline+Hair+Company&amp;query_place_id=ChIJHT-LljQJlVQRaJsjd1MtscY">Read reviews on Google</a>
+      <a class="client-review-link" href="https://www.google.com/maps/search/?api=1&amp;query=Timberline+Hair+Company&amp;query_place_id=ChIJHT-LljQJlVQRaJsjd1MtscY" target="_blank" rel="noopener noreferrer">Read reviews on Google<span class="sr-only"> (opens in a new tab)</span></a>
       <a class="btn btn-dark" href="book/">Book Now</a>
     </div>
   </section>
@@ -340,5 +364,12 @@
     <p><a href="/privacy/">Privacy Policy</a></p>
   </footer>
 
+  <script>
+    document.querySelectorAll('.client-review-open').forEach((button) => {
+      const dialog = document.getElementById(button.getAttribute('aria-controls'));
+      button.addEventListener('click', () => dialog.showModal());
+      dialog.addEventListener('close', () => button.focus());
+    });
+  </script>
 </body>
 </html>
