@@ -1354,3 +1354,95 @@ summary:focus-visible {
   outline-offset: 4px;
 }
 
+/* Homepage client reviews */
+.client-reviews {
+  padding: 0 3rem 3rem;
+  text-align: center;
+}
+
+.client-reviews h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 0 0 2rem;
+}
+
+.client-review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto 2rem;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.client-review-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: 1.5rem;
+  border: 1px solid #d9cabb;
+  border-radius: 30px;
+  background: #fffaf3;
+}
+
+.client-review-mark {
+  color: #2f5d3a;
+  font-family: "fatfrank", sans-serif;
+  font-size: 3rem;
+  line-height: 0.75;
+}
+
+.client-review-card blockquote {
+  margin: 0;
+}
+
+.client-review-card p {
+  line-height: 1.5;
+}
+
+.client-review-source {
+  margin-top: auto;
+  padding-top: 1rem;
+  color: #2f5d3a;
+}
+
+.client-review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem 1.5rem;
+}
+
+.client-review-link {
+  color: #2f5d3a;
+  text-underline-offset: 0.2em;
+}
+
+.client-review-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .client-reviews {
+    padding: 0 1.5rem 3rem;
+  }
+
+  .client-review-grid {
+    grid-template-columns: 1fr;
+    max-width: 450px;
+  }
+}
+
+@media (max-width: 480px) {
+  .client-reviews {
+    padding-bottom: 1.5rem;
+  }
+
+  .client-review-actions {
+    flex-direction: column;
+  }
+}
